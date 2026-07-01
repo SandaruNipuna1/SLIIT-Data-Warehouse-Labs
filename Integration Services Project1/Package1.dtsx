@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="6/18/2026 6:29:31 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="SANDARU-NIPUNA"
+  DTS:CreatorName="SANDARU-NIPUNA\Sandaru Nipuna"
+  DTS:DTSID="{7783A0FE-34B9-48CB-BA00-4FDEFDD379DF}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5467.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionGUID="{7B7DF0F4-A0AF-46E4-BB3F-0F0B6F76C9AA}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables />
+</DTS:Executable>
